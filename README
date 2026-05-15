@@ -1,0 +1,43 @@
+4760-2026-P5
+Name: Rebecca Hanessian
+Date: 5/1/2026
+Environment: macOS (Unix style)
+How to compile the project:
+	Type 'make'
+How to run the project:
+	./oss [-h] [-n proc] [-s simul] [-t timelimitForChildren] 
+	[-i fractionOfSecondToLaunchChildren] [-f logfile] [-m logmode]
+Example:
+	./oss -n 7 -s 3 -t 5 -i 0.3 -f log.txt -m 1
+Explanation: 
+	-proc is the number of user processes to launch
+	-simul is the number of processes that can run simultaneously
+	-timeLimitForChildren is the maximum simulated time that should pass before child 
+		process terminates (in seconds)
+	-fractionOdSecondToLaunchChildren is the minimum interval between launching child 
+		processes
+	-logfile is the filename to write OSS output
+	-logmode is either standard '1' or verbose '2'
+	Default proc is 15, default simul is 7, default timeLimitForChildren is 5.7,
+		default fractionOfSecondToLaunchChildren is 0.2, default logfile is 'logfile.txt', 
+		default logmode is 1.
+Generative AI:
+	Codex, openAI
+Prompts:
+	I built the skeleton of this project with helper functions and a basic main outline, 
+	stemming from the project documentation. I filled in anything that could be reused
+	from project 4. I created an outline of the deadlock detection algorithm. I wrote
+	the remaining helper functions. At this point, I used Codex. I started by having 
+	it find any errors or inconsistencies. Next, I had it make changes that reflect
+	best coding practices. Then I asked it to implement any safety/validation checks
+	that were missing. After that, I repeatedly had it run through the oss and user_proc 
+	files to ensure that all the requirements were met and that even rare scenarios
+	would be appropriately handled.
+Summary:
+	Codex proved to be the best platform that I have used for coding assistance thus far.
+	It was able to find inconsistencies across multiple files and make appropriate changes
+	to address them. It was not a perfect tool that created everything all at once,
+	and I didn't ask it to. It had to repeatedly examine both files and compile and run
+	the program to find all necessary changes, but overall it was thorough and helped
+	eliminate many errors I could have easily missed. Overall, it sped up the process
+	and helped me to utilize best coding practices that I have overlooked in the past.
